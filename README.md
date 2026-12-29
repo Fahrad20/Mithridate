@@ -116,7 +116,7 @@ The check opens the main page and up to four pages linked from it. It reads the 
 - It does not sign in, guess passwords, send forms or try to break in.
 - It does not ask for internal files without the written consent of the site’s owner.
 - It does not see the admin panel, mistakes in the code or weak passwords. This is not a penetration test, and a report without findings does not prove that a site is secure.
-- It does not pass the address of the site to other services. Only the names and versions of JavaScript libraries go to [OSV](https://osv.dev/), an open database of vulnerabilities, and that can be switched off.
+- It does not send the address of the site to online scanners or databases. Only the names and versions of JavaScript libraries go to [OSV](https://osv.dev/), an open database of vulnerabilities, and that can be switched off.
 
 ## How it is built
 
