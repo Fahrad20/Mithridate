@@ -1,0 +1,17 @@
+name: "Question / Вопрос"
+description: "Ask about the check, the report or the terms / Вопрос о проверке, об отчёте или об условиях"
+title: "Question / Вопрос: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Questions here are public. For a private one, write to Telegram [@fahrad_l](https://t.me/fahrad_l) or to [levonyanfahrad@gmail.com](mailto:levonyanfahrad@gmail.com). Please do not describe weak spots of a site here.
+
+        Вопросы здесь видны всем. Для личного вопроса напишите в Telegram [@fahrad_l](https://t.me/fahrad_l) или на [levonyanfahrad@gmail.com](mailto:levonyanfahrad@gmail.com). Слабые места сайта здесь, пожалуйста, не описывайте.
+  - type: textarea
+    id: question
+    attributes:
+      label: "Your question / Ваш вопрос"
+    validations:
+      required: true

@@ -1,0 +1,55 @@
+name: "Order a check / Заказать проверку"
+description: "One check, a check with repairs, or security together with search / Разовая проверка, проверка с исправлением или безопасность вместе с поиском"
+title: "Request / Заявка: "
+labels: ["project request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This request is public.** Do not write here what is wrong with the site, and leave out passwords and keys. To name the site privately, write to Telegram [@fahrad_l](https://t.me/fahrad_l) or to [levonyanfahrad@gmail.com](mailto:levonyanfahrad@gmail.com).
+
+        **Эта заявка видна всем.** Не пишите здесь, что не так с сайтом, и не указывайте пароли и ключи. Чтобы назвать сайт не публично, напишите в Telegram [@fahrad_l](https://t.me/fahrad_l) или на [levonyanfahrad@gmail.com](mailto:levonyanfahrad@gmail.com).
+  - type: dropdown
+    id: service
+    attributes:
+      label: "What do you need? / Что нужно?"
+      options:
+        - "One check / Разовая проверка"
+        - "A check with repairs / Проверка с исправлением"
+        - "Security and search / Безопасность и поиск"
+        - "Not sure yet / Пока не знаю"
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: "Language of the report / Язык отчёта"
+      options:
+        - "English / Английский"
+        - "Russian / Русский"
+        - "Armenian / Армянский"
+    validations:
+      required: true
+  - type: input
+    id: site
+    attributes:
+      label: "Site / Сайт"
+      description: "Optional: you can send it privately instead / Необязательно: можно прислать лично"
+      placeholder: "https://example.com"
+  - type: input
+    id: deadline
+    attributes:
+      label: "Deadline / Сроки"
+      placeholder: "In a week, by spring, no rush... / Через неделю, к весне, не горит..."
+  - type: input
+    id: contact
+    attributes:
+      label: "How to reach you / Как с вами связаться"
+      description: "Optional: Telegram or email. You can also just wait for an answer here. / Необязательно: Telegram или почта. Можно просто ждать ответа здесь."
+  - type: checkboxes
+    id: owner
+    attributes:
+      label: "Your right to order a check / Право заказать проверку"
+      options:
+        - label: "I own this site or am authorised to order its check / Я владею этим сайтом или уполномочен(а) заказать его проверку"
+          required: true
