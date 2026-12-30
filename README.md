@@ -89,7 +89,7 @@ The same check runs again and compares itself with the first one. A point counts
   </picture>
 </p>
 
-The check opens the main page, up to four pages linked from it and one address that does not exist, to see the error page. It reads the answers of the server, the scripts of the site itself, the certificate and the DNS records of the domain. The requests go one at a time with a pause between them, and links closed by `robots.txt` are left alone. Then Chrome opens the main page once, with an empty profile and without a click, because only a browser shows the cookies and scripts that a page adds later and what it was refused. Advertising is not loaded.
+The check opens the main page, up to four pages linked from it and one address that does not exist, to see the error page. It reads the answers of the server, the scripts of the site itself, the certificate and the DNS records of the domain. The requests go one at a time with a pause between them, and links closed by `robots.txt` are left alone. Then Chrome opens the main page with an empty profile and without a click, because only a browser shows the cookies and scripts that a page adds later and what it was refused. When the site has no working list of allowed scripts (CSP), Chrome opens the same page two more times, to fit such a policy and to try it before anyone installs it. Advertising is not loaded.
 
 <p align="center">
   <picture>
@@ -122,7 +122,7 @@ The check opens the main page, up to four pages linked from it and one address t
 
 | Part | Built with |
 |---|---|
-| **Reading** | Python without third-party packages, no more than 100 requests to a site, and one visit to the main page in Chrome |
+| **Reading** | Python without third-party packages, no more than 100 requests to a site, and one visit to the main page in Chrome, three when a policy for scripts is fitted |
 | **Rules** | 38 possible findings based on 31 primary sources, each due for another reading after 180 days |
 | **Report** | SVG charts printed to PDF by Chrome, all texts in three languages |
 | **Tests** | 416 automated tests |
