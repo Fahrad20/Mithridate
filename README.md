@@ -3,7 +3,7 @@
     <source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" srcset="assets/still/hero-mobile.svg">
     <source media="(max-width: 767px)" srcset="assets/hero-mobile.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/hero.svg">
-    <img src="assets/hero.svg" width="100%" alt="Mithridate, a website security check. What outsiders can see on your site, and what to fix first. A drop falls into an apothecary jar, and twenty cells light up on it: 11 points found, then only 3 left after the repairs.">
+    <img src="assets/hero.svg" width="100%" alt="Mithridate, a website security check. What outsiders can see on your site, and what to fix first. A drop falls into an apothecary jar, and twenty-one cells light up on it: 11 points found, then only 3 left after the repairs.">
   </picture>
 </h1>
 
@@ -12,7 +12,7 @@
   <a href="README.ru.md"><img src="assets/btn-lang.svg" height="40" alt="Русская версия"></a>
 </p>
 
-Mithridate looks at a website from outside, as a visitor’s browser does, and checks twenty points. The report shows how urgent each problem is, which part of the site it is in and what it can lead to. It comes in English, Russian or Armenian, and the owner of the site can read it without a programmer.
+Mithridate looks at a website from outside, as a visitor’s browser does, and checks twenty-one points. The report shows how urgent each problem is, which part of the site it is in and what it can lead to. It comes in English, Russian or Armenian, and the owner of the site can read it without a programmer.
 
 ## What you get
 
@@ -37,14 +37,14 @@ Sample charts before and after the repairs, two pages each:
 
 <sub>The site corner-cafe.example is invented, here and in all the pictures.</sub>
 
-## Twenty points, three questions
+## Twenty-one points, three questions
 
 <p align="center">
   <picture>
     <source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" srcset="assets/still/report-mobile.svg">
     <source media="(max-width: 767px)" srcset="assets/report-mobile.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/report.svg">
-    <img src="assets/report.svg" width="100%" alt="The same twenty cells answer three questions. How urgent is it: 2 to fix now, 5 worth fixing, 4 could be better, 8 in order, 1 not checked. Where is it: connection, pages, visitors, server, mail and domain. What can it lead to: intercepted data, lost visitors, foreign code, leaked information, deception in your name.">
+    <img src="assets/report.svg" width="100%" alt="The same twenty-one cells answer three questions. How urgent is it: 2 to fix now, 5 worth fixing, 4 could be better, 9 in order, 1 not checked. Where is it: connection, pages, visitors, server, mail and domain. What can it lead to: intercepted data, lost visitors, foreign code, leaked information, deception in your name.">
   </picture>
 </p>
 
@@ -72,7 +72,7 @@ The detailed review opens with a list of work: what to do, who does it and how t
     <source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" srcset="assets/still/repeat-mobile.svg">
     <source media="(max-width: 767px)" srcset="assets/repeat-mobile.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/repeat.svg">
-    <img src="assets/repeat.svg" width="100%" alt="The second check of the sample site. Twenty ribbons run from 16 November to 7 December: 8 points fixed, 0 new, 3 remaining and none of them urgent.">
+    <img src="assets/repeat.svg" width="100%" alt="The second check of the sample site. Twenty-one ribbons run from 16 November to 7 December: 8 points fixed, 0 new, 3 remaining and none of them urgent.">
   </picture>
 </p>
 
@@ -89,22 +89,22 @@ The same check runs again and compares itself with the first one. A point counts
   </picture>
 </p>
 
-The check opens the main page and up to four pages linked from it. It reads the answers of the server, the certificate and the DNS records of the domain. The requests go one at a time with a pause between them, and links closed by `robots.txt` are left alone. It usually takes 10 to 20 seconds.
+The check opens the main page and up to four pages linked from it. It reads the answers of the server, the scripts of the site itself, the certificate and the DNS records of the domain. The requests go one at a time with a pause between them, and links closed by `robots.txt` are left alone.
 
 <p align="center">
   <picture>
     <source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" srcset="assets/still/checks-mobile.svg">
     <source media="(max-width: 767px)" srcset="assets/checks-mobile.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/checks.svg">
-    <img src="assets/checks.svg" width="100%" alt="Twenty painted tiles, one for each point, in five rows: connection, pages, visitors, server, mail and domain. The tiles turn over and show the result of the sample.">
+    <img src="assets/checks.svg" width="100%" alt="Twenty-one painted tiles, one for each point, in five rows: connection, pages, visitors, server, mail and domain. The tiles turn over and show the result of the sample.">
   </picture>
 </p>
 
 <details>
-<summary><b>All twenty points</b></summary>
+<summary><b>All twenty-one points</b></summary>
 
 - **Connection:** access over HTTPS, the certificate, the move from HTTP to HTTPS, the address with and without www, outdated versions of TLS, the memory of HTTPS in the browser (HSTS).
-- **Pages:** forms that send data unencrypted, parts of a page loaded unencrypted, JavaScript libraries with known vulnerabilities, verification of outside scripts, the script policy (CSP).
+- **Pages:** secret keys left in pages and scripts, forms that send data unencrypted, parts of a page loaded unencrypted, JavaScript libraries and the framework of the site with known vulnerabilities, verification of outside scripts, the script policy (CSP).
 - **Visitors:** protection of session cookies, display inside other people’s pages, guessing of file types, page addresses passed to other sites.
 - **Server:** version numbers of the software and, only with the owner’s written consent, internal files left open.
 - **Mail and domain:** who may send mail from the domain (SPF), what happens to forged mail (DMARC), who may issue certificates (CAA).
@@ -116,20 +116,20 @@ The check opens the main page and up to four pages linked from it. It reads the 
 - It does not sign in, guess passwords, send forms or try to break in.
 - It does not ask for internal files without the written consent of the site’s owner.
 - It does not see the admin panel, mistakes in the code or weak passwords. This is not a penetration test, and a report without findings does not prove that a site is secure.
-- It does not send the address of the site to online scanners or databases. Only the names and versions of JavaScript libraries go to [OSV](https://osv.dev/), an open database of vulnerabilities, and that can be switched off.
+- It does not send the address of the site to online scanners or databases. Only the names and versions of JavaScript libraries and of the framework go to [OSV](https://osv.dev/), an open database of vulnerabilities, and for five projects their names go to GitHub, where they publish their own advisories. Both can be switched off.
 
 ## How it is built
 
 | Part | Built with |
 |---|---|
 | **Reading** | Python without third-party packages, no more than 60 requests to a site |
-| **Rules** | 28 possible findings based on 18 primary sources, each due for another reading after 180 days |
+| **Rules** | 33 possible findings based on 23 primary sources, each due for another reading after 180 days |
 | **Report** | SVG charts printed to PDF by Chrome, all texts in three languages |
-| **Tests** | 273 automated tests |
+| **Tests** | 337 automated tests |
 
 The answers of a site are saved first and judged later without a network. So the report can be drawn again in another language, and the site is not asked twice. One of the tests makes sure that the charts give nothing away: two sites with different problems of the same urgency in the same places must get identical charts.
 
-<sub>Counted on 29 December 2026.</sub>
+<sub>Counted on 30 December 2026.</sub>
 
 ## The name
 
