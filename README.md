@@ -3,7 +3,7 @@
     <source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" srcset="assets/still/hero-mobile.svg">
     <source media="(max-width: 767px)" srcset="assets/hero-mobile.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/hero.svg">
-    <img src="assets/hero.svg" width="100%" alt="Mithridate, a website security check. What outsiders can see on your site, and what to fix first. A drop falls into an apothecary jar, and twenty-nine cells light up on it: 11 points found, then only 3 left after the repairs.">
+    <img src="assets/hero.svg" width="100%" alt="Mithridate, a website security check. What outsiders can see on your site, and what to fix first. A drop falls into an apothecary jar, and thirty cells light up on it: 11 points found, then only 3 left after the repairs.">
   </picture>
 </h1>
 
@@ -12,7 +12,7 @@
   <a href="README.ru.md"><img src="assets/btn-lang.svg" height="40" alt="Русская версия"></a>
 </p>
 
-Mithridate looks at a website from outside, as a visitor’s browser does, and checks twenty-nine points. The report shows how urgent each problem is, which part of the site it is in and what it can lead to. It comes in English, Russian or Armenian, and the owner of the site can read it without a programmer.
+Mithridate looks at a website from outside, as a visitor’s browser does, and checks thirty points. The report shows how urgent each problem is, which part of the site it is in and what it can lead to. It comes in English, Russian or Armenian, and the owner of the site can read it without a programmer.
 
 ## What you get
 
@@ -37,14 +37,14 @@ Sample charts before and after the repairs, two pages each:
 
 <sub>The site corner-cafe.example is invented, here and in all the pictures.</sub>
 
-## Twenty-nine points, three questions
+## Thirty points, three questions
 
 <p align="center">
   <picture>
     <source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" srcset="assets/still/report-mobile.svg">
     <source media="(max-width: 767px)" srcset="assets/report-mobile.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/report.svg">
-    <img src="assets/report.svg" width="100%" alt="The same twenty-nine cells answer three questions. How urgent is it: 2 to fix now, 5 worth fixing, 4 could be better, 16 in order, 2 not checked. Where is it: connection, pages, visitors, server, mail and domain. What can it lead to: intercepted data, lost visitors, foreign code, leaked information, deception in your name.">
+    <img src="assets/report.svg" width="100%" alt="The same thirty cells answer three questions. How urgent is it: 2 to fix now, 5 worth fixing, 4 could be better, 17 in order, 2 not checked. Where is it: connection, pages, visitors, server, mail and domain. What can it lead to: intercepted data, lost visitors, foreign code, leaked information, deception in your name.">
   </picture>
 </p>
 
@@ -72,7 +72,7 @@ The detailed review opens with a list of work: what to do, who does it and how t
     <source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" srcset="assets/still/repeat-mobile.svg">
     <source media="(max-width: 767px)" srcset="assets/repeat-mobile.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/repeat.svg">
-    <img src="assets/repeat.svg" width="100%" alt="The second check of the sample site. Twenty-nine ribbons run from 16 November to 7 December: 8 points fixed, 0 new, 3 remaining and none of them urgent.">
+    <img src="assets/repeat.svg" width="100%" alt="The second check of the sample site. Thirty ribbons run from 16 November to 7 December: 8 points fixed, 0 new, 3 remaining and none of them urgent.">
   </picture>
 </p>
 
@@ -96,18 +96,18 @@ The check opens the main page, up to four pages linked from it and one address t
     <source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" srcset="assets/still/checks-mobile.svg">
     <source media="(max-width: 767px)" srcset="assets/checks-mobile.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/checks.svg">
-    <img src="assets/checks.svg" width="100%" alt="Twenty-nine painted tiles, one for each point, in five rows: connection, pages, visitors, server, mail and domain. The tiles turn over and show the result of the sample.">
+    <img src="assets/checks.svg" width="100%" alt="Thirty painted tiles, one for each point, in five rows: connection, pages, visitors, server, mail and domain. The tiles turn over and show the result of the sample.">
   </picture>
 </p>
 
 <details>
-<summary><b>All twenty-nine points</b></summary>
+<summary><b>All thirty points</b></summary>
 
 - **Connection:** access over HTTPS, the certificate, the move from HTTP to HTTPS, the address with and without www, outdated versions of TLS, the memory of HTTPS in the browser (HSTS).
 - **Pages:** secret keys left in pages and scripts, forms that send data unencrypted, parts of a page loaded unencrypted, parts of the main page that the browser refused to load or run, JavaScript libraries and the framework of the site with known vulnerabilities, verification of outside scripts, the source code of scripts left open, the script policy (CSP).
 - **Visitors:** protection of session cookies, display inside other people’s pages, guessing of file types, page addresses passed to other sites and, only with the owner’s written consent, pages that another site can read in the name of a visitor.
 - **Server:** debug mode and details of errors shown to visitors, version numbers of the software and, only with the owner’s written consent, internal files left open.
-- **Mail and domain:** when the registration of the domain ends, whether its signature in DNS is broken (DNSSEC), who may send mail from the domain (SPF), the keys that sign its mail (DKIM), whether mail to it has to be encrypted (MTA-STS), what happens to forged mail (DMARC), who may issue certificates (CAA).
+- **Mail and domain:** when the registration of the domain ends, whether its signature in DNS is broken (DNSSEC), whether a forgotten name leads to a service that is gone and whether the certificate of the site is revoked (only when asked for), who may send mail from the domain (SPF), the keys that sign its mail (DKIM), whether mail to it has to be encrypted (MTA-STS), what happens to forged mail (DMARC), who may issue certificates (CAA).
 
 </details>
 
@@ -116,7 +116,7 @@ The check opens the main page, up to four pages linked from it and one address t
 - It does not sign in, guess passwords, send forms or try to break in.
 - It does not ask for internal files without the written consent of the site’s owner.
 - It does not see the admin panel, mistakes in the code or weak passwords. This is not a penetration test, and a report without findings does not prove that a site is secure.
-- It does not send the address of the site to online scanners or databases. The registry of the zone hears the name of the domain, which it keeps itself. Only the names and versions of JavaScript libraries and of the framework go to [OSV](https://osv.dev/), an open database of vulnerabilities, and for five projects their names go to GitHub, where they publish their own advisories. These two can be switched off.
+- It does not send the address of the site to online scanners or databases. The registry of the zone hears the name of the domain, which it keeps itself. The point about forgotten names is looked at only when asked for, because [Cert Spotter](https://sslmate.com/certspotter/), a service that reads the open logs of certificates, then hears the name of the domain too. Only the names and versions of JavaScript libraries and of the framework go to [OSV](https://osv.dev/), an open database of vulnerabilities, and for five projects their names go to GitHub, where they publish their own advisories. These two can be switched off.
 
 ## How it is built
 
