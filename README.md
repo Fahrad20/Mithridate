@@ -125,11 +125,11 @@ The check opens the main page, up to four pages linked from it and one address t
 | **Reading** | Python without third-party packages, no more than 100 requests to a site, and one visit to the main page in Chrome, three when a policy for scripts is fitted |
 | **Rules** | 52 possible findings based on 43 primary sources, each due for another reading after 180 days |
 | **Report** | SVG charts printed to PDF by Chrome, all texts in three languages |
-| **Tests** | 518 automated tests |
+| **Tests** | 561 automated tests |
 
 The answers of a site are saved first and judged later without a network. So the report can be drawn again in another language, and the site is not asked twice. One of the tests makes sure that the charts give nothing away: two sites with different problems of the same urgency in the same places must get identical charts.
 
-<sub>Counted on 31 December 2026.</sub>
+<sub>Counted on 2 January 2027.</sub>
 
 ## The name
 
